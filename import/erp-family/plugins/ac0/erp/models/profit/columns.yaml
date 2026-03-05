@@ -1,0 +1,46 @@
+columns:
+    id:
+        label: id
+        type: text
+        searchable: true
+        sortable: true
+    consultant_name:
+        label: 'ac0.erp::lang.consultant'
+        type: text
+        searchable: true
+        sortable: true
+        relation: consultant
+        valueFrom: fullName
+    payment_id:
+        label: 'ac0.erp::lang.payment'
+        type: text
+        searchable: true
+        sortable: true
+        relation: payment
+        valueFrom: id
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        type: text
+        searchable: true
+        sortable: true
+    amount:
+        label: 'ac0.erp::lang.amount'
+        type: text
+        sortable: true
+    is_paid:
+        label: 'ac0.erp::lang.is_paid'
+        type: text
+        sortable: true
+    created_at:
+        label: 'ac0.erp::lang.created_at'
+        type: datetime
+        searchable: false
+        sortable: true
+    updated_at:
+        label: 'ac0.erp::lang.updated_at'
+        type: datetime
+        sortable: true
+    deleted_at:
+        label: 'ac0.erp::lang.deleted_at'
+        type: datetime
+        sortable: true

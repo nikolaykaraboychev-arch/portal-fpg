@@ -1,0 +1,8 @@
+payments:
+    label: Payments
+    view:
+        list: $/ac0/erp/models/payment/columns.yaml
+        toolbarButtons: []
+    manage:
+        form: $/ac0/erp/models/payment/fields_deal.yaml
+        recordsPerPage: 10

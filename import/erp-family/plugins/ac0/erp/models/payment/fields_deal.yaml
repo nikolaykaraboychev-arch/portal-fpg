@@ -1,0 +1,112 @@
+tabs:
+    fields:
+        commissions:
+            label: 'ac0.erp::lang.commissions'
+            span: full
+            path: $/ac0/erp/controllers/deals/profits.php
+            type: partial
+            tab: 'ac0.erp::lang.commissions'
+        created_at:
+            label: 'ac0.erp::lang.created_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        updated_at:
+            label: 'ac0.erp::lang.updated_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        deleted_at:
+            label: 'ac0.erp::lang.deleted_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+fields:
+    id:
+        label: '#'
+        span: full
+        disabled: 1
+        readOnly: 1
+        hidden: 1
+        context:
+            - update
+            - preview
+        type: number
+    deal:
+        label: 'ac0.erp::lang.deal'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/ac0/erp/models/deal/columns.yaml
+        span: full
+        hidden: 1
+        required: 1
+        type: recordfinder
+    client:
+        label: 'ac0.erp::lang.client'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/ac0/erp/models/client/columns.yaml
+        span: auto
+        hidden: 1
+        required: 1
+        type: recordfinder
+    consultant:
+        label: 'ac0.erp::lang.consultant'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/../modules/backend/models/user/columns.yaml
+        span: auto
+        hidden: 1
+        required: 1
+        type: recordfinder
+    due_date:
+        label: 'ac0.erp::lang.due_date'
+        mode: date
+        span: auto
+        required: 1
+        type: datepicker
+    is_paid:
+        label: 'ac0.erp::lang.is_paid'
+        span: auto
+        type: switch
+    total_amount:
+        label: 'ac0.erp::lang.amount'
+        span: auto
+        type: number
+    amount_for_commission:
+        label: 'ac0.erp::lang.amount_commissions'
+        span: auto
+        required: 1
+        type: number
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        span: auto
+        disabled: 1
+        readOnly: 1
+        required: 1
+        type: number
+    commission:
+        label: 'ac0.erp::lang.commission'
+        span: auto
+        disabled: 1
+        readOnly: 1
+        required: 0
+        type: number

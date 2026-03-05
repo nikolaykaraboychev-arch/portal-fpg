@@ -1,0 +1,50 @@
+tabs:
+    fields:
+        created_at:
+            label: 'ac0.erp::lang.created_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        updated_at:
+            label: 'ac0.erp::lang.updated_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        deleted_at:
+            label: 'ac0.erp::lang.deleted_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+fields:
+    id:
+        label: '#'
+        span: full
+        disabled: 1
+        readOnly: 1
+        context:
+            - update
+            - preview
+        type: number
+    name:
+        label: 'ac0.erp::lang.name'
+        span: full
+        required: 1
+        type: text

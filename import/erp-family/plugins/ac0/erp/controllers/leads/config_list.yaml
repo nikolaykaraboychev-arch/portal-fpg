@@ -1,0 +1,12 @@
+list: $/ac0/erp/models/lead/columns.yaml
+modelClass: Ac0\Erp\Models\Lead
+title: Leads
+noRecordsMessage: 'backend::lang.list.no_records'
+showSetup: true
+showCheckboxes: true
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'
+recordUrl: 'ac0/erp/leads/update/:id'

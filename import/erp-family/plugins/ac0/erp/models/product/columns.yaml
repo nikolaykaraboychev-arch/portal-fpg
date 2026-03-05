@@ -1,0 +1,42 @@
+columns:
+    id:
+        label: '#'
+        type: text
+        searchable: true
+        sortable: true
+    name:
+        label: 'ac0.erp::lang.product_type'
+        type: number
+        searchable: true
+        sortable: true
+    product_type:
+        label: 'ac0.erp::lang.product_type'
+        type: number
+        searchable: true
+        sortable: true
+        relation: product_type
+        valueFrom: name
+    company:
+        label: 'ac0.erp::lang.company'
+        type: text
+        searchable: true
+        sortable: true
+        relation: company
+        valueFrom: name
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        type: text
+        searchable: true
+        sortable: true
+    created_at:
+        label: 'ac0.erp::lang.created_at'
+        type: datetime
+        sortable: true
+    updated_at:
+        label: 'ac0.erp::lang.updated_at'
+        type: datetime
+        sortable: true
+    deleted_at:
+        label: 'ac0.erp::lang.deleted_at'
+        type: datetime
+        sortable: true

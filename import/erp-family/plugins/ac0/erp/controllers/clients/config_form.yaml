@@ -1,0 +1,10 @@
+name: Clients
+form: $/ac0/erp/models/client/fields.yaml
+modelClass: Ac0\Erp\Models\Client
+defaultRedirect: ac0/erp/clients
+create:
+    redirect: 'ac0/erp/clients/update/:id'
+    redirectClose: ac0/erp/clients
+update:
+    redirect: ac0/erp/clients
+    redirectClose: ac0/erp/clients

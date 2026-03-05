@@ -1,0 +1,11 @@
+columns:
+    id:
+        label: '#'
+        type: number
+        searchable: true
+        sortable: true
+    name:
+        label: 'ac0.erp::lang.name'
+        type: text
+        searchable: true
+        sortable: true

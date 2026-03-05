@@ -1,0 +1,11 @@
+name: Level
+modelClass: Ac0\Erp\Models\Level
+form: $/ac0/erp/models/level/fields.yaml
+defaultRedirect: ac0/erp/level
+create:
+    redirect: 'ac0/erp/level/update/:id'
+    redirectClose: ac0/erp/level
+update:
+    redirect: ac0/erp/level
+    redirectClose: ac0/erp/level
+preview: {  }

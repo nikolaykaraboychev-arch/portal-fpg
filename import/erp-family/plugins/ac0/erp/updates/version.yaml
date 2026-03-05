@@ -1,0 +1,98 @@
+v1.0.1:
+    - 'Initialize plugin'
+v1.0.2:
+    - 'Created table ac0_erp_levels'
+    - builder_table_create_ac0_erp_levels.php
+v1.0.3:
+    - 'Add new backend user columns'
+    - migration_103.php
+v1.0.4:
+    - 'Created table ac0_erp_product_types'
+    - builder_table_create_ac0_erp_product_types.php
+v1.0.5:
+    - 'Created table ac0_erp_leads'
+    - builder_table_create_ac0_erp_leads.php
+v1.0.6:
+    - 'Updated table ac0_erp_leads'
+    - builder_table_update_ac0_erp_leads.php
+v1.0.7:
+    - 'Created table ac0_erp_clients'
+    - builder_table_create_ac0_erp_clients.php
+v1.0.8:
+    - 'Created table ac0_erp_companies'
+    - builder_table_create_ac0_erp_companies.php
+v1.0.9:
+    - 'Created table ac0_erp_products'
+    - builder_table_create_ac0_erp_products.php
+v1.0.10:
+    - 'Updated table ac0_erp_products'
+    - builder_table_update_ac0_erp_products.php
+v1.0.11:
+    - 'Created table ac0_erp_deals'
+    - builder_table_create_ac0_erp_deals.php
+v1.0.12:
+    - 'Updated table ac0_erp_deals'
+    - builder_table_update_ac0_erp_deals.php
+v1.0.13:
+    - 'Created table ac0_erp_payments'
+    - builder_table_create_ac0_erp_payments.php
+v1.0.14:
+    - 'Updated table ac0_erp_products'
+    - builder_table_update_ac0_erp_products_2.php
+v1.0.15:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments.php
+v1.0.16:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_2.php
+v1.0.17:
+    - 'Updated table ac0_erp_deals'
+    - builder_table_update_ac0_erp_deals_2.php
+v1.0.18:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_3.php
+v1.0.19:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_4.php
+v1.0.20:
+    - 'Created table ac0_erp_profits'
+    - builder_table_create_ac0_erp_profits.php
+v1.0.21:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_5.php
+v1.0.22:
+    - 'Updated table ac0_erp_deals'
+    - builder_table_update_ac0_erp_deals_3.php
+v1.0.23:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_6.php
+v1.0.24:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_7.php
+v1.0.25:
+    - 'Updated table ac0_erp_deals'
+    - builder_table_update_ac0_erp_deals_4.php
+v1.0.26:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_8.php
+v1.0.27:
+    - 'Updated table ac0_erp_profits'
+    - builder_table_update_ac0_erp_profits.php
+v1.0.28:
+    - 'Updated table ac0_erp_deals'
+    - builder_table_update_ac0_erp_deals_5.php
+v1.0.29:
+    - 'extend user'
+    - migration_1029.php
+v1.0.30:
+    - 'extend user fields'
+    - migration_1030.php
+v1.0.31:
+    - 'Updated table ac0_erp_product_types'
+    - builder_table_update_ac0_erp_product_types.php
+v1.0.32:
+    - 'Updated table ac0_erp_product_types'
+    - builder_table_update_ac0_erp_product_types_2.php
+v1.0.33:
+    - 'Updated table ac0_erp_payments'
+    - builder_table_update_ac0_erp_payments_9.php

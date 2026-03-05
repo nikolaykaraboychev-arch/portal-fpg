@@ -1,0 +1,15 @@
+columns:
+    id:
+        label: '#'
+        type: number
+        searchable: true
+        sortable: true
+    name:
+        label: 'ac0.erp::lang.name'
+        type: text
+        searchable: true
+        sortable: true
+    commission:
+        label: 'ac0.erp::lang.commission'
+        type: number
+        sortable: true

@@ -1,0 +1,26 @@
+columns:
+    due_date:
+        label: 'ac0.erp::lang.due_date'
+        type: date
+        searchable: true
+        sortable: true
+    total_amount:
+        label: 'ac0.erp::lang.amount'
+        type: text
+        searchable: true
+        sortable: true
+    amount_for_commission:
+        label: 'ac0.erp::lang.amount_commissions'
+        type: text
+        searchable: true
+        sortable: true
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        type: text
+        searchable: true
+        sortable: true
+    commission:
+        label: 'ac0.erp::lang.commission'
+        type: text
+        searchable: true
+        sortable: true

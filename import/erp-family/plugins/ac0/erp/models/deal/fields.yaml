@@ -1,0 +1,141 @@
+tabs:
+    fields:
+        payments_partial:
+            label: 'ac0.erp::lang.payments'
+            span: full
+            path: $/ac0/erp/controllers/deals/payments.php
+            context:
+                - update
+                - preview
+            type: partial
+            tab: 'ac0.erp::lang.payments'
+        files:
+            label: 'ac0.erp::lang.files'
+            mode: file
+            useCaption: true
+            thumbOptions:
+                mode: crop
+                extension: auto
+            span: full
+            type: fileupload
+            tab: 'ac0.erp::lang.files'
+        created_at:
+            label: 'ac0.erp::lang.created_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        updated_at:
+            label: 'ac0.erp::lang.updated_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        deleted_at:
+            label: 'ac0.erp::lang.deleted_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+fields:
+    id:
+        label: '#'
+        span: full
+        disabled: 1
+        readOnly: 1
+        context:
+            - update
+            - preview
+        type: number
+    product:
+        label: 'ac0.erp::lang.product'
+        nameFrom: name
+        descriptionFrom: description
+        span: full
+        required: 1
+        type: relation
+    client:
+        label: 'ac0.erp::lang.client'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/ac0/erp/models/client/columns.yaml
+        span: auto
+        required: 1
+        type: recordfinder
+    consultant:
+        label: 'ac0.erp::lang.consultant'
+        nameFrom: fullName
+        descriptionFrom: description
+        list: $/../modules/backend/models/user/columns.yaml
+        span: auto
+        required: 1
+        type: recordfinder
+    document_number:
+        label: 'ac0.erp::lang.document_number'
+        span: auto
+        required: 0
+        type: text
+    reg_number:
+        label: 'ac0.erp::lang.reg_number'
+        span: auto
+        required: 0
+        type: text
+    from:
+        label: 'ac0.erp::lang.effective_from'
+        mode: date
+        span: auto
+        required: 0
+        type: datepicker
+    to:
+        label: 'ac0.erp::lang.effective_to'
+        mode: date
+        span: auto
+        type: datepicker
+    prize:
+        label: 'ac0.erp::lang.prize'
+        span: auto
+        required: 1
+        type: number
+    full_prize:
+        label: 'ac0.erp::lang.full_prize'
+        span: auto
+        required: 1
+        type: number
+    payments_count:
+        label: 'ac0.erp::lang.payments_count'
+        span: auto
+        required: 1
+        type: number
+    insurance_type:
+        label: 'ac0.erp::lang.insurance_type'
+        options:
+            individual: Индивидуална
+            family: Семейна
+            company: Фирмена
+        showSearch: true
+        span: auto
+        type: dropdown
+    is_new:
+        label: 'ac0.erp::lang.is_new'
+        span: auto
+        default: 1
+        type: switch
+    is_entered_in_sirma:
+        label: 'ac0.erp::lang.is_entered_in_sirma'
+        span: auto
+        type: switch

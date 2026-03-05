@@ -1,0 +1,12 @@
+title: 'ac0.erp::lang.product_type'
+modelClass: Ac0\Erp\Models\ProductType
+list: $/ac0/erp/models/producttype/columns.yaml
+recordUrl: 'ac0/erp/producttype/update/:id'
+noRecordsMessage: 'backend::lang.list.no_records'
+recordsPerPage: 20
+showSetup: true
+showCheckboxes: true
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'

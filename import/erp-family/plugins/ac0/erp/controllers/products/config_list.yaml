@@ -1,0 +1,12 @@
+list: $/ac0/erp/models/product/columns.yaml
+modelClass: Ac0\Erp\Models\Product
+title: Products
+noRecordsMessage: 'backend::lang.list.no_records'
+showSetup: true
+showCheckboxes: true
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'
+recordUrl: 'ac0/erp/products/update/:id'

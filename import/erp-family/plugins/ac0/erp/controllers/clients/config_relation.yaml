@@ -1,0 +1,13 @@
+deals:
+    label: Deals
+    customMessages:
+        buttonCreate: ac0.erp::lang.new_deal
+        titleCreateForm: ac0.erp::lang.new_deal
+    view:
+        list: $/ac0/erp/models/deal/columns.yaml
+        toolbarButtons: create
+        recordUrl: ac0/erp/deals/update/:id
+        showCheckboxes: false
+    manage:
+        form: $/ac0/erp/models/deal/fields.yaml
+        recordsPerPage: 10

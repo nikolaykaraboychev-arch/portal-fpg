@@ -1,0 +1,26 @@
+# scopes.yaml
+scopes:
+
+#    category:
+#        label: Category
+#        modelClass: Acme\Blog\Models\Category
+#        conditions: category_id in (:value)
+#        nameFrom: name
+
+    sector:
+        label: ac0.erp::lang.sectors_name
+        type: group
+        modelScope: Ac0\Erp\Models\Deal::sectors
+        options:
+            insurance: ac0.erp::lang.sectors.insurance
+            pension_funds: ac0.erp::lang.sectors.pension_funds
+            credits: ac0.erp::lang.sectors.credits
+            medical_tourism: ac0.erp::lang.sectors.medical_tourism
+            investment_products: ac0.erp::lang.sectors.investment_products
+
+    created_at:
+        label: ac0.erp::lang.created_at
+        type: date
+        conditions:
+            after: created_at >= ':value'
+            between: created_at >= ':after' AND created_at <= ':before'

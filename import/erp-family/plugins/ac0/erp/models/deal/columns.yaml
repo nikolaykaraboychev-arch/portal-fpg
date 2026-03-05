@@ -1,0 +1,73 @@
+columns:
+    id:
+        label: '#'
+        type: text
+        searchable: true
+        sortable: true
+    product_name:
+        label: 'ac0.erp::lang.product'
+        type: text
+        searchable: true
+        sortable: true
+        relation: product
+        valueFrom: name
+    client_name:
+        label: 'ac0.erp::lang.client'
+        type: text
+        searchable: true
+        sortable: true
+        relation: client
+        valueFrom: name
+    consultant_name:
+        label: 'ac0.erp::lang.consultant'
+        type: text
+        searchable: true
+        sortable: true
+        relation: consultant
+        valueFrom: fullName
+    document_number:
+        label: 'ac0.erp::lang.document_number'
+        type: text
+        searchable: true
+        sortable: true
+    reg_number:
+        label: 'ac0.erp::lang.reg_number'
+        type: text
+        searchable: true
+        sortable: true
+    from:
+        label: 'ac0.erp::lang.effective_from'
+        type: date
+        searchable: true
+        sortable: true
+    to:
+        label: 'ac0.erp::lang.effective_to'
+        type: date
+        searchable: true
+        sortable: true
+    prize:
+        label: 'ac0.erp::lang.prize'
+        type: text
+        searchable: true
+        sortable: true
+    payments_count:
+        label: 'ac0.erp::lang.payments_count'
+        type: number
+    is_paid:
+        label: 'ac0.erp::lang.is_paid'
+        type: switch
+    is_entered_in_sirma:
+        label: 'ac0.erp::lang.is_entered_in_sirma'
+        type: switch
+    created_at:
+        label: 'ac0.erp::lang.created_at'
+        type: datetime
+        sortable: true
+    updated_at:
+        label: 'ac0.erp::lang.updated_at'
+        type: datetime
+        sortable: true
+    deleted_at:
+        label: 'ac0.erp::lang.deleted_at'
+        type: datetime
+        sortable: true

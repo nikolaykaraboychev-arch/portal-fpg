@@ -1,0 +1,79 @@
+tabs:
+    fields:
+        deals:
+            label: 'ac0.erp::lang.deals'
+            span: full
+            path: $/ac0/erp/controllers/clients/deals.php
+            context:
+                - update
+                - preview
+            type: partial
+            tab: 'ac0.erp::lang.deals'
+        created_at:
+            label: 'ac0.erp::lang.created_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        updated_at:
+            label: 'ac0.erp::lang.updated_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        deleted_at:
+            label: 'ac0.erp::lang.deleted_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+fields:
+    id:
+        label: '#'
+        span: full
+        disabled: 1
+        readOnly: 1
+        context:
+            - update
+            - preview
+        type: number
+    name:
+        label: 'ac0.erp::lang.name'
+        span: full
+        disabled: 0
+        required: 1
+        type: text
+    egn:
+        label: 'ac0.erp::lang.egn'
+        span: auto
+        type: text
+    phone:
+        label: 'ac0.erp::lang.phone'
+        span: auto
+        type: text
+    email:
+        label: 'ac0.erp::lang.email'
+        span: auto
+        type: text
+    lead:
+        label: 'ac0.erp::lang.lead'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/ac0/erp/models/lead/columns.yaml
+        span: auto
+        type: recordfinder

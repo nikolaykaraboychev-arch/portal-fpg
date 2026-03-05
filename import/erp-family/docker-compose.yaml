@@ -1,0 +1,15 @@
+version: '2'
+
+services:
+  mysql:
+    image: 'mysql:8'
+    ports:
+      - 3306:3306
+    volumes:
+      - ./data/mysql:/var/lib/mysql
+    environment:
+      - MYSQL_ROOT_PASSWORD=erp
+      - MYSQL_DATABASE=erp
+      - MYSQL_USER=erp
+      - MYSQL_PASSWORD=erp
+

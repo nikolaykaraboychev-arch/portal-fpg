@@ -1,0 +1,12 @@
+title: 'ac0.erp::lang.level'
+modelClass: Ac0\Erp\Models\Level
+list: $/ac0/erp/models/level/columns.yaml
+recordUrl: 'ac0/erp/level/update/:id'
+noRecordsMessage: 'backend::lang.list.no_records'
+recordsPerPage: 20
+showSetup: true
+showCheckboxes: true
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'

@@ -1,0 +1,21 @@
+columns:
+    consultant_name:
+        label: 'ac0.erp::lang.consultant'
+        type: text
+        searchable: true
+        sortable: true
+        relation: consultant
+        valueFrom: fullName
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        type: text
+        searchable: true
+        sortable: true
+    amount:
+        label: 'ac0.erp::lang.amount'
+        type: text
+        sortable: true
+    is_paid:
+        label: 'ac0.erp::lang.is_paid'
+        type: text
+        sortable: true

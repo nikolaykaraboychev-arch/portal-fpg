@@ -1,0 +1,10 @@
+name: Leads
+form: $/ac0/erp/models/lead/fields.yaml
+modelClass: Ac0\Erp\Models\Lead
+defaultRedirect: ac0/erp/leads
+create:
+    redirect: 'ac0/erp/leads/update/:id'
+    redirectClose: ac0/erp/leads
+update:
+    redirect: ac0/erp/leads
+    redirectClose: ac0/erp/leads

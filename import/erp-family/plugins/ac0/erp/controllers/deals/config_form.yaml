@@ -1,0 +1,10 @@
+name: Deals
+form: $/ac0/erp/models/deal/fields.yaml
+modelClass: Ac0\Erp\Models\Deal
+defaultRedirect: ac0/erp/deals
+create:
+    redirect: 'ac0/erp/deals/update/:id'
+    redirectClose: ac0/erp/deals
+update:
+    redirect: ac0/erp/deals
+    redirectClose: ac0/erp/deals

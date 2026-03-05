@@ -1,0 +1,85 @@
+plugin:
+    name: 'ac0.erp::lang.plugin.name'
+    description: 'ac0.erp::lang.plugin.description'
+    author: Ac0
+    icon: oc-icon-archive
+    homepage: ''
+permissions:
+    commission:
+        tab: 'ac0.erp::lang.commission'
+        label: 'ac0.erp::lang.commission'
+    product_types:
+        tab: 'ac0.erp::lang.product_types'
+        label: 'ac0.erp::lang.product_types'
+    reports:
+        tab: 'ac0.erp::lang.report'
+        label: 'ac0.erp::lang.report'
+    products:
+        tab: 'ac0.erp::lang.products'
+        label: 'ac0.erp::lang.products'
+    leads:
+        tab: 'ac0.erp::lang.leads'
+        label: 'ac0.erp::lang.leads'
+    clients:
+        tab: 'ac0.erp::lang.clients'
+        label: 'ac0.erp::lang.clients'
+    companies:
+        tab: 'ac0.erp::lang.companies'
+        label: 'ac0.erp::lang.companies'
+    deals:
+        tab: 'ac0.erp::lang.deals'
+        label: 'ac0.erp::lang.deals'
+    payments:
+        tab: 'ac0.erp::lang.payments'
+        label: 'ac0.erp::lang.payments'
+navigation:
+    erp:
+        label: 'ac0.erp::lang.plugin.name'
+        url: ac0/erp/dashboard
+        icon: icon-life-ring
+        sideMenu:
+            erp-dashboard:
+                label: 'ac0.erp::lang.dashboard'
+                url: ac0/erp/dashboard
+                icon: icon-dashboard
+                counter: ''
+            erp-clients:
+                label: 'ac0.erp::lang.clients'
+                url: ac0/erp/clients
+                icon: icon-user
+                permissions:
+                    - clients
+            erp-deals:
+                label: 'ac0.erp::lang.deals'
+                url: ac0/erp/deals
+                icon: icon-suitcase
+                permissions:
+                    - deals
+            erp-companies:
+                label: 'ac0.erp::lang.companies'
+                url: ac0/erp/companies
+                icon: icon-users
+            erp-product-types:
+                label: 'ac0.erp::lang.product_types'
+                url: ac0/erp/producttype
+                icon: icon-sitemap
+            erp-products:
+                label: 'ac0.erp::lang.products'
+                url: ac0/erp/products
+                icon: icon-dropbox
+                permissions:
+                    - products
+            erp-leads:
+                label: 'ac0.erp::lang.leads'
+                url: ac0/erp/leads
+                icon: icon-sitemap
+            erp-levels:
+                label: 'ac0.erp::lang.levels'
+                url: ac0/erp/level
+                icon: icon-signal
+            erp-reports:
+                label: 'ac0.erp::lang.report'
+                url: ac0/erp/report
+                icon: icon-file-text-o
+                permissions:
+                    - report

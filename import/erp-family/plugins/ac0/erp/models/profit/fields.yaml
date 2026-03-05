@@ -1,0 +1,71 @@
+tabs:
+    fields:
+        created_at:
+            label: 'ac0.erp::lang.created_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        updated_at:
+            label: 'ac0.erp::lang.updated_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+        deleted_at:
+            label: 'ac0.erp::lang.deleted_at'
+            mode: datetime
+            span: auto
+            disabled: 1
+            readOnly: 1
+            context:
+                - update
+                - preview
+            type: datepicker
+            tab: 'ac0.erp::lang.dates'
+fields:
+    id:
+        label: '#'
+        span: full
+        disabled: 1
+        readOnly: 1
+        context:
+            - update
+            - preview
+        type: number
+    consultant:
+        label: 'ac0.erp::lang.consultant'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/../modules/backend/models/user/columns.yaml
+        span: auto
+        type: recordfinder
+    payment_id:
+        label: 'ac0.erp::lang.payment'
+        nameFrom: name
+        descriptionFrom: description
+        list: $/ac0/erp/models/payment/columns.yaml
+        span: auto
+        type: recordfinder
+    percent_commission:
+        label: 'ac0.erp::lang.percent_commission'
+        span: auto
+        type: number
+    amount:
+        label: 'ac0.erp::lang.amount'
+        span: auto
+        type: number
+    is_paid:
+        label: 'ac0.erp::lang.is_paid'
+        span: auto
+        type: checkbox

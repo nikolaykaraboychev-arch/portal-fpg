@@ -1,0 +1,10 @@
+name: Products
+form: $/ac0/erp/models/product/fields.yaml
+modelClass: Ac0\Erp\Models\Product
+defaultRedirect: ac0/erp/products
+create:
+    redirect: 'ac0/erp/products/update/:id'
+    redirectClose: ac0/erp/products
+update:
+    redirect: ac0/erp/products
+    redirectClose: ac0/erp/products

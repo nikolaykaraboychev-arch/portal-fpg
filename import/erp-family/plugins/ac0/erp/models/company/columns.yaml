@@ -1,0 +1,23 @@
+columns:
+    id:
+        label: '#'
+        type: number
+        searchable: true
+        sortable: true
+    name:
+        label: 'ac0.erp::lang.name'
+        type: text
+        searchable: true
+        sortable: true
+    created_at:
+        label: 'ac0.erp::lang.created_at'
+        type: datetime
+        sortable: true
+    updated_at:
+        label: 'ac0.erp::lang.updated_at'
+        type: datetime
+        sortable: true
+    deleted_at:
+        label: 'ac0.erp::lang.deleted_at'
+        type: datetime
+        sortable: true

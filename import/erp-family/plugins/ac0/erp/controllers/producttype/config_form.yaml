@@ -1,0 +1,10 @@
+name: ProductType
+form: $/ac0/erp/models/producttype/fields.yaml
+modelClass: Ac0\Erp\Models\ProductType
+defaultRedirect: ac0/erp/producttype
+create:
+    redirect: 'ac0/erp/producttype/update/:id'
+    redirectClose: ac0/erp/producttype
+update:
+    redirect: ac0/erp/producttype
+    redirectClose: ac0/erp/producttype
