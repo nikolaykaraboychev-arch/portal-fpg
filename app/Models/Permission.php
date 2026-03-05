@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Permission extends Model
 {
-    protected $fillable = ['name', 'slug', 'module'];
+    protected $fillable = ['name', 'module', 'label'];
 
     public function roles(): BelongsToMany
     {

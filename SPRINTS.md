@@ -8,16 +8,17 @@
 - Audit framework (no PII)
 - Seed roles/permissions (idempotent)
 
-## Sprint 2 — Reviews Dashboard MVP ✅/🟡
+## Sprint 2 — Reviews Dashboard MVP ✅
 
 - Reviews CRUD + comments + status flow
 - RBAC (вкл. own rule ако има)
 - Audit events for reviews
 
-## Sprint 3 — Settings / Admin foundation
+## Sprint 3 — Settings / Admin foundation ✅
 
 - Audit Viewer UI
 - Users/Roles UI (view + assignments)
+- Roles Management + Permission Matrix
 
 ## Sprint 4 — Marketing
 

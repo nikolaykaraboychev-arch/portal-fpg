@@ -132,7 +132,7 @@ class MenuService
         ];
 
         // Admin section
-        if ($user->hasAccess('users.view') || $user->hasAccess('audit.view')) {
+        if ($user->hasAccess('users.view') || $user->hasAccess('roles.view') || $user->hasAccess('audit.view')) {
             $menu[] = ['type' => 'divider', 'label' => 'Администрация'];
             
             if ($user->hasAccess('users.view')) {
@@ -141,6 +141,15 @@ class MenuService
                     'icon' => 'user-cog',
                     'route' => 'users.index',
                     'permission' => 'users.view',
+                ];
+            }
+            
+            if ($user->hasAccess('roles.view')) {
+                $menu[] = [
+                    'label' => 'Роли и Права',
+                    'icon' => 'shield-key',
+                    'route' => 'roles.index',
+                    'permission' => 'roles.view',
                 ];
             }
             

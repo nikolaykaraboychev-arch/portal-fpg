@@ -95,4 +95,9 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/users', App\Livewire\Users\UserList::class)
         ->name('users.index')
         ->middleware('can:users.manage');
+
+    // Sprint 3: Roles (admin only)
+    Route::get('/roles', App\Livewire\Roles\RoleList::class)
+        ->name('roles.index')
+        ->middleware('can:roles.view');
 });
